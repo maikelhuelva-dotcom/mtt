@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mijaíl Trubéjin — Interiorismo</title>
+<meta id="metaDesc" name="description" content="Mijaíl Trubéjin — Interiorista y Project Manager de Interiores. Proyectos residenciales y comerciales.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0B'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23FF2E93'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#0B0B0B;--mute:#595959;--soft:#E6E6E6;--line:#0B0B0B;--pink:#FF2E93;--pad:clamp(20px,3.4vw,48px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0B0B;--fg:#F2F2F2;--mute:#A8A8A8;--soft:#262626;--line:#F2F2F2}}
+:root[data-theme="dark"]{--bg:#0B0B0B;--fg:#F2F2F2;--mute:#A8A8A8;--soft:#262626;--line:#F2F2F2}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;-webkit-tap-highlight-color:transparent;background:var(--bg);color:var(--fg);font-family:Inter,Helvetica,Arial,sans-serif;font-weight:300}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:13px}
+.ul:hover{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:6px}
+.wrap{padding:0 var(--pad)}
+section[id]{scroll-margin-top:24px}
+/* hero */
+#hero{position:relative;height:100svh;min-height:560px;background:#0B0B0B;color:#fff;overflow:hidden;--x:50%;--y:55%;cursor:none;touch-action:pan-y}
+.L{position:absolute;inset:0}
+.a{background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 120px),#0B0B0B}
+.b{width:100%;height:100%;-webkit-mask-image:radial-gradient(circle 190px at var(--x) var(--y),#000 55%,transparent 100%);mask-image:radial-gradient(circle 190px at var(--x) var(--y),#000 55%,transparent 100%)}
+.ring{position:absolute;left:var(--x);top:var(--y);width:380px;height:380px;margin:-190px 0 0 -190px;border:1px solid var(--pink);border-radius:50%;pointer-events:none}
+.dot{position:absolute;left:var(--x);top:var(--y);width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--pink);border-radius:50%;pointer-events:none}
+.top{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:calc(24px + env(safe-area-inset-top,0px)) var(--pad) 0;font-size:18px;z-index:3;cursor:auto}
+.brand .sub{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;color:#A8A8A8}
+.brand .sub a:hover{color:#fff}
+.lang{justify-self:end;display:flex;gap:6px;align-items:center}
+.lang button{padding:2px 4px}
+.lang button+button::before{content:"/";margin-right:10px;color:#6B6B6B;text-decoration:none;display:inline-block}
+.lang button[aria-pressed="true"]{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:6px}
+.tag{position:absolute;left:var(--pad);bottom:40px;max-width:min(720px,70vw);font-size:clamp(26px,3.4vw,48px);line-height:1.1;z-index:2;pointer-events:none}
+.modes{position:absolute;right:var(--pad);bottom:32px;width:48px;height:48px;border:1px solid #6B6B6B;display:flex;align-items:center;justify-content:center;z-index:3;cursor:pointer}
+/* menu */
+#menu{position:fixed;inset:0;background:var(--bg);z-index:10;display:none;flex-direction:column;justify-content:center;padding:0 var(--pad);gap:8px}
+#menu.open{display:flex}
+#menu a{font-size:clamp(40px,9vw,120px);line-height:1.05}
+#menu .x{position:absolute;top:calc(24px + env(safe-area-inset-top,0px));right:var(--pad);font-size:18px}
+/* sections */
+.two{display:grid;grid-template-columns:3fr 9fr;gap:24px}
+.head{margin-bottom:32px}
+.head h2{margin:0;font-size:clamp(30px,3.2vw,46px);font-weight:400}
+#portfolio{padding-top:clamp(80px,12vw,160px);padding-bottom:clamp(80px,12vw,160px)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.card{position:relative;display:block;overflow:hidden;background:var(--soft);transform:scale(var(--s,1));transform-origin:center;will-change:transform}
+.card .ph{position:absolute;inset:0;transition:transform .8s}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card:hover .ph{transform:scale(1.04)}
+.card .ov{position:absolute;inset:0;background:var(--pink);opacity:0;transition:opacity .35s;padding:28px;display:flex;flex-direction:column;justify-content:space-between;color:#0B0B0B}
+.card:hover .ov,.card:focus-visible .ov{opacity:1}
+.card .t{font-size:clamp(24px,2.6vw,40px)}
+.card .yr{margin-top:12px}
+.c8{grid-column:span 8;height:min(560px,60vw)}.c4{grid-column:span 4;height:min(560px,60vw)}
+.c4b{grid-column:span 4;height:min(480px,52vw)}.c8b{grid-column:span 8;height:min(480px,52vw)}
+.list .card{grid-column:1/-1;height:96px;transform:none;background:transparent;border-top:1px solid var(--line)}
+.list .ph{display:none}
+.list .ov{opacity:1;background:transparent;color:var(--fg);flex-direction:row;align-items:center;padding:0;transition:background .3s}
+.list .card:hover .ov{background:var(--pink);color:#0B0B0B;padding:0 16px}
+#cv{padding-bottom:clamp(80px,12vw,160px)}
+#cv .box{border-top:1px solid var(--line);padding-top:24px}
+#cv h2{margin:0 0 28px;font-size:clamp(28px,3.4vw,48px);line-height:1.15;font-weight:400;max-width:900px}
+#cv .lead{margin:0 0 20px;font-size:clamp(19px,2vw,28px);line-height:1.35;max-width:820px}
+#cv .req{margin:0 0 72px;color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px}
+.facts h3,.tools h3{margin:0 0 16px;font-size:14px;font-weight:400;color:var(--mute)}
+.facts p,.facts li{font-size:16px;line-height:1.6;margin:0}
+.facts ul{list-style:none;margin:0;padding:0}
+.facts .sub{margin-top:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);padding:6px 14px;font-size:15px}
+.facts .yrs{font-size:clamp(36px,4vw,56px);line-height:1;margin:0 0 20px}
+.tools{margin-top:72px}
+.filters{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flabel{color:var(--mute);min-width:64px}
+.fchip{border:1px solid var(--line);padding:8px 16px;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.fchip:hover{border-color:var(--pink)}
+.fchip[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#0B0B0B}
+.more{margin-top:32px}
+.more button{font-size:18px;padding:12px 0;border-bottom:2px solid var(--pink)}
+.card .top2{display:flex;justify-content:space-between;gap:12px}
+.card .ph.txt{display:flex;align-items:flex-end;padding:28px;color:var(--fg)}
+.card .ph.txt .t{font-size:clamp(24px,2.6vw,40px)}
+#contact{background:#0B0B0B;color:#fff;padding:clamp(72px,9vw,120px) var(--pad) 40px}
+#contact .cl{color:#A8A8A8;margin-bottom:32px}
+#contact .links{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;font-size:clamp(20px,2.2vw,30px)}
+#contact .soc{display:contents}
+.callbtn{display:inline-flex;align-items:center;gap:12px;border:1px solid #fff;padding:14px 24px;font-size:18px;transition:background .2s,color .2s,border-color .2s}
+.callbtn:hover{background:var(--pink);border-color:var(--pink);color:#0B0B0B}
+#contact .base{display:flex;justify-content:flex-end;margin-top:clamp(64px,8vw,120px);color:#A8A8A8}
+@media (max-width:760px){
+.two{grid-template-columns:1fr}.facts{grid-template-columns:1fr}
+.c8,.c4,.c4b,.c8b{grid-column:1/-1;height:80vw}
+.ring{width:260px;height:260px;margin:-130px 0 0 -130px}.top{font-size:16px}
+.tag{max-width:calc(100vw - 2 * var(--pad))}
+}
+@media (max-width:760px){
+.top{font-size:15px;column-gap:8px}
+.lang button,.brand .sub a{display:inline-block;padding:8px 6px}
+.brand .sub{margin-top:6px;gap:0}
+.tag{max-width:calc(100vw - 2 * var(--pad) - 64px)}
+.filters{gap:8px}
+}
+@media (hover:none){.card:focus .ov{opacity:1}}
+@media (pointer:coarse){.fchip{min-height:44px}.callbtn,#menu a,#menu .x,#open,.modes{min-height:44px}.modes{min-width:48px}}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.card .ph,.card .ov{transition:none}}
+</style>
+</head>
+<body>
+
+<header id="hero" aria-label="Intro">
+<div class="L a"></div>
+<svg class="L b" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="1440" height="900" fill="#262626"/>
+<g fill="none" stroke="#F2F2F2" stroke-width="1.4">
+<rect x="300" y="170" width="840" height="560"/><path d="M300 420H700M700 170V420M860 730V500H1140M1020 170V330H1140"/>
+<circle cx="560" cy="580" r="90"/><path d="M470 580H650M560 490V670"/>
+<path d="M120 170H300M120 730H300M1140 170H1320M1140 730H1320" stroke-dasharray="6 8"/>
+</g>
+<path d="M300 170L1140 730" stroke="#FF2E93" stroke-width="1.4" fill="none"/>
+</svg>
+<div class="ring" aria-hidden="true"></div><div class="dot" aria-hidden="true"></div>
+<nav class="top" aria-label="Main">
+<div class="brand">
+<a href="#" class="ul" data-i="name">Mijaíl Trubéjin</a>
+<ul class="sub mono">
+<li><a class="ul" href="#cv" data-i="cv">CV</a></li>
+<li><a class="ul" href="#portfolio" data-i="portfolio">Portfolio</a></li>
+<li><a class="ul" href="#contact" data-i="contact">Contacto</a></li>
+</ul>
+</div>
+<button id="open" class="ul" aria-expanded="false" aria-controls="menu" data-i="menu">Menú</button>
+<div class="lang mono" role="group" aria-label="Idioma / Language / Язык">
+<button data-l="es" aria-pressed="true">ES</button><button data-l="ru" aria-pressed="false">RU</button><button data-l="en" aria-pressed="false">EN</button>
+</div>
+</nav>
+<p class="tag" data-i="tag">Interiores residenciales y comerciales</p>
+<button class="modes" id="modes" aria-label="Grid / List" aria-pressed="false" hidden>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+</button>
+</header>
+
+<div id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+<button class="x ul" id="close" data-i="close">Cerrar</button>
+<a class="ul" href="#portfolio" data-i="portfolio">Portfolio</a>
+<a class="ul" href="#cv" data-i="cv">CV</a>
+<a class="ul" href="#contact" data-i="contact">Contacto</a>
+</div>
+
+<main>
+<section id="portfolio" class="wrap">
+<div class="head"><h2 data-i="portfolio">Portfolio</h2></div>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+<div class="more"><button id="more" type="button"></button></div>
+</section>
+
+<section id="cv" class="wrap">
+<div class="box two">
+<div class="mono" style="color:var(--mute)" data-i="cv">CV</div>
+<div>
+<h2 data-i="pos">Interiorista y Project Manager de Interiores — Proyectos residenciales y comerciales</h2>
+<p class="lead" data-i="sum">Más de 15 años de experiencia en diseño de interiores y gestión de proyectos (residenciales y comerciales), desde la idea y el control de obra hasta la selección de mobiliario, iluminación y decoración. Espacios funcionales, estéticos y bien ejecutados.</p>
+
+<div class="facts">
+<div>
+<h3 data-i="exp">Experiencia</h3>
+<p class="yrs" data-i="yrs">15 años</p>
+<ul>
+<li>Irina Koltsova (<span data-i="studio">estudio de diseño</span>)</li>
+<li>El Grupo PIK</li>
+<li>FLIK</li>
+<li>Luxury Engineering</li>
+<li>AG-TECH</li>
+<li data-i="private">Práctica privada (autónomo)</li>
+<li>Dom Laverna</li>
+</ul>
+<p class="sub mono" data-i="places">Moscú · San Petersburgo · España</p>
+</div>
+<div>
+<h3 data-i="edu">Formación</h3>
+<ul>
+<li><span data-i="edu1">Escuela de Arte León Ortega — CFGS P.D.O.D. (desde 2023)</span></li>
+<li style="margin-top:12px"><span data-i="edu2">Escuela de Arte de Ivánovo — Diseño de Interiores (2003–2007)</span></li>
+</ul>
+</div>
+<div>
+<h3 data-i="langs">Idiomas</h3>
+<div class="chips">
+<span class="chip" data-i="l2">Español</span><span class="chip" data-i="l1">Ruso</span><span class="chip" data-i="l3">Inglés</span>
+</div>
+</div>
+</div>
+
+<div class="tools">
+<h3 data-i="tools">Herramientas</h3>
+<div class="chips">
+<span class="chip">AutoCAD</span><span class="chip">SketchUp</span><span class="chip">V-Ray</span><span class="chip">Adobe Photoshop</span><span class="chip">Canva</span><span class="chip">Excel</span><span class="chip">Presto</span><span class="chip">InDesign</span><span class="chip">Basecamp</span><span class="chip">Trello</span><span class="chip">Bitrix</span><span class="chip">Notion</span><span class="chip">Kaiten</span><span class="chip">Word</span><span class="chip">Google AI Nano Banana</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<section id="contact" aria-label="Contact">
+<div class="cl mono" data-i="contact">Contacto</div>
+<div class="links">
+<a class="callbtn" href="tel:+34653936596"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-i="call">Llamar</span></a>
+<a class="ul" href="https://wa.me/34653936596" target="_blank" rel="noopener">WhatsApp</a>
+<div class="soc" id="soc"></div>
+</div>
+<div class="base mono"><span data-i="country">España</span></div>
+</section>
+
+<script>
+(function(){
+/* ===== EDIT HERE: social links (leave "" to hide) ===== */
+var SOCIAL={instagram:"",linkedin:""};
+
+/* ===== EDIT HERE: projects. Optional per project: image:"img/file.jpg" (photo) and url:"page.html" (link). ===== */
+var PLACES={es:{es:"España",ru:"Испания",en:"Spain"},be:{es:"Bélgica",ru:"Бельгия",en:"Belgium"},ru:{es:"Rusia",ru:"Россия",en:"Russia"}};
+var PROJECTS=[
+{title:"Cervecería",built:true,place:"es",city:{es:"Huelva",ru:"Уэльва",en:"Huelva"},year:2025},
+{title:"Centro de Salud",built:true,place:"ru",city:{es:"Moscú",ru:"Москва",en:"Moscow"},year:2016},
+{title:"Acne Studio",place:"es",year:2025},
+{title:"Kit Constructor",place:"es",year:2024},
+{title:"Jette",place:"be",city:{es:"Bruselas",ru:"Брюссель",en:"Brussels"},year:2026},
+{title:"Taller",place:"es",year:2025}
+];
+
+var T={
+es:{title:"Mijaíl Trubéjin — Interiorismo",desc:"Mijaíl Trubéjin — Interiorista y Project Manager de Interiores. Proyectos residenciales y comerciales.",name:"Mijaíl Trubéjin",tag:"Interiores residenciales y comerciales",yrs:"15 años",all:"Todos",fplace:"Lugar",fyear:"Año",call:"Llamar",showall:"Ver todos los proyectos →",less:"Ver menos",fstatus:"Estado",built:"Realizados",done:"Realizado",country:"España",menu:"Menú",close:"Cerrar",portfolio:"Portfolio",cv:"CV",contact:"Contacto",
+pos:"Interiorista y Project Manager de Interiores — Proyectos residenciales y comerciales",
+sum:"Diseño de interiores y gestión de proyectos residenciales y comerciales, desde la idea hasta el control de obra.",
+exp:"Experiencia",studio:"estudio de diseño",private:"Práctica privada (autónomo)",places:"Moscú · San Petersburgo · España",
+edu:"Formación",edu1:"Escuela de Arte León Ortega — CFGS P.D.O.D. (desde 2023)",edu2:"Escuela de Arte de Ivánovo — Diseño de Interiores (2003–2007)",
+langs:"Idiomas",l1:"Ruso",l2:"Español",l3:"Inglés",tools:"Herramientas",
+},
+ru:{title:"Михаил Трубехин — Дизайн интерьеров",desc:"Михаил Трубехин — дизайнер интерьеров и руководитель интерьерных проектов. Жилые и коммерческие пространства.",name:"Михаил Трубехин",tag:"Жилые и коммерческие интерьеры",yrs:"15 лет",all:"Все",fplace:"Место",fyear:"Год",call:"Позвонить",showall:"Показать все проекты →",less:"Свернуть",fstatus:"Статус",built:"Реализованные",done:"Реализован",country:"Испания",menu:"Меню",close:"Закрыть",portfolio:"Портфолио",cv:"CV",contact:"Контакты",
+pos:"Дизайнер интерьеров и руководитель интерьерных проектов — жилые и коммерческие пространства",
+sum:"Дизайн интерьеров и управление проектами жилых и коммерческих объектов — от концепции до контроля реализации.",
+exp:"Опыт",studio:"дизайн-студия",private:"Частная практика",places:"Москва · Санкт-Петербург · Испания",
+edu:"Образование",edu1:"Escuela de Arte León Ortega — CFGS P.D.O.D. (с 2023)",edu2:"Escuela de Arte de Ivánovo — дизайн интерьеров (2003–2007)",
+langs:"Языки",l1:"Русский",l2:"Испанский",l3:"Английский",tools:"Инструменты",
+},
+en:{title:"Mijaíl Trubéjin — Interior Design",desc:"Mijaíl Trubéjin — Interior Designer & Interior Project Manager. Residential and commercial spaces.",name:"Mijaíl Trubéjin",tag:"Residential & commercial interiors",yrs:"15 years",all:"All",fplace:"Location",fyear:"Year",call:"Call",showall:"Show all projects →",less:"Show less",fstatus:"Status",built:"Completed",done:"Completed",country:"Spain",menu:"Menu",close:"Close",portfolio:"Portfolio",cv:"CV",contact:"Contact",
+pos:"Interior Designer & Interior Project Manager — Residential & Commercial Spaces",
+sum:"Interior design and project management for residential and commercial spaces, from concept to site supervision.",
+exp:"Experience",studio:"design studio",private:"Private practice (freelance)",places:"Moscow · Saint Petersburg · Spain",
+edu:"Education",edu1:"Escuela de Arte León Ortega — CFGS P.D.O.D. (since 2023)",edu2:"Escuela de Arte de Ivánovo — Interior Design (2003–2007)",
+langs:"Languages",l1:"Russian",l2:"Spanish",l3:"English",tools:"Tools",
+}
+};
+var lang="es";
+try{var saved=localStorage.getItem("lang");if(saved&&T[saved])lang=saved;}catch(e){}
+
+var grid=document.getElementById("grid"),modes=document.getElementById("modes"),cards=[],tick=false,reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function pick(o){return typeof o==="string"?o:(o&&(o[lang]||o.es))||"";}
+function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;}
+
+var fp="all",fy="all",fs="all",exp=false;
+function pool(){return PROJECTS.filter(function(p){return fs==="built"?p.built:(exp||!p.built);});}
+function chip(label,on,fn){var b=el("button","fchip",label);b.type="button";b.setAttribute("aria-pressed",on?"true":"false");b.addEventListener("click",fn);return b;}
+function setF(kind,v){if(kind==="status"){fs=v;fp="all";fy="all";}else if(kind==="place")fp=v;else fy=v;renderProjects();}
+function renderFilters(){
+var box=document.getElementById("filters"),places=[],years=[];box.textContent="";
+pool().forEach(function(p){if(places.indexOf(p.place)<0)places.push(p.place);if(years.indexOf(p.year)<0)years.push(p.year);});
+years.sort(function(a,b){return b-a;});
+[["fstatus",["built"],"status",fs],["fplace",places,"place",fp],["fyear",years,"year",fy]].forEach(function(g){
+var row=el("div","frow");row.appendChild(el("span","mono flabel",T[lang][g[0]]));
+row.appendChild(chip(T[lang].all,g[3]==="all",function(){setF(g[2],"all");}));
+g[1].forEach(function(v){var lb=g[2]==="status"?T[lang].built:g[2]==="place"?PLACES[v][lang]:String(v);row.appendChild(chip(lb,String(g[3])===String(v),function(){setF(g[2],v);}));});
+box.appendChild(row);
+});
+}
+function renderProjects(){
+renderFilters();
+grid.textContent="";cards=[];modes.hidden=!PROJECTS.length;
+var list=pool().filter(function(p){return (fp==="all"||p.place===fp)&&(fy==="all"||String(p.year)===String(fy));});
+list.forEach(function(p,i){
+var cls="card "+["c8","c4","c4b","c8b"][i%4],a=p.url?el("a",cls):el("article",cls);
+if(p.url)a.href=p.url;else a.tabIndex=0;
+var ph=el("div","ph");
+if(p.image){var img=document.createElement("img");img.src=p.image;img.alt=pick(p.title);img.loading="lazy";ph.appendChild(img);}
+else{ph.className="ph txt";ph.appendChild(el("div","t",pick(p.title)));}
+var ov=el("div","ov"),bot=el("div"),tp=el("div","top2");
+tp.appendChild(el("span","mono",PLACES[p.place][lang]+(p.city?", "+pick(p.city):"")));
+if(p.built)tp.appendChild(el("span","mono",T[lang].done));
+bot.appendChild(el("div","t",pick(p.title)));bot.appendChild(el("div","mono yr",String(p.year)));
+ov.appendChild(tp);ov.appendChild(bot);
+a.appendChild(ph);a.appendChild(ov);grid.appendChild(a);cards.push(a);
+});
+var more=document.getElementById("more");
+more.parentNode.hidden=fs==="built"||!PROJECTS.some(function(p){return p.built;});
+more.textContent=exp?T[lang].less:T[lang].showall;
+scale();
+}
+document.getElementById("more").addEventListener("click",function(){exp=!exp;fp="all";fy="all";renderProjects();});
+function renderSocial(){
+var box=document.getElementById("soc");box.textContent="";
+[["Instagram",SOCIAL.instagram],["LinkedIn",SOCIAL.linkedin]].forEach(function(s){
+if(!s[1])return;var a=el("a","ul",s[0]);a.href=s[1];a.target="_blank";a.rel="noopener";box.appendChild(a);
+});
+box.hidden=!box.children.length;
+}
+function setLang(l){
+lang=l;try{localStorage.setItem("lang",l);}catch(e){}
+document.documentElement.lang=l;document.title=T[l].title;
+document.getElementById("metaDesc").setAttribute("content",T[l].desc);
+document.querySelectorAll("[data-i]").forEach(function(n){var v=T[l][n.getAttribute("data-i")];if(v!=null)n.textContent=v;});
+document.querySelectorAll("[data-l]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false");});
+renderProjects();
+}
+document.querySelectorAll("[data-l]").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-l"));});});
+
+var menu=document.getElementById("menu"),openBtn=document.getElementById("open");
+function toggle(o){menu.classList.toggle("open",o);document.body.style.overflow=o?"hidden":"";openBtn.setAttribute("aria-expanded",o?"true":"false");if(o)document.getElementById("close").focus();else openBtn.focus();}
+openBtn.addEventListener("click",function(){toggle(true);});
+document.getElementById("close").addEventListener("click",function(){toggle(false);});
+menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open");document.body.style.overflow="";openBtn.setAttribute("aria-expanded","false");});});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu.classList.contains("open"))toggle(false);});
+
+modes.addEventListener("click",function(){var l=grid.classList.toggle("list");modes.setAttribute("aria-pressed",l?"true":"false");cards.forEach(function(c){c.style.removeProperty("--s");});scale();});
+
+var hero=document.getElementById("hero"),tx=0.5,ty=0.55,cx=0.5,cy=0.55,touched=false;
+var lastTouch=0;
+function aim(e){var r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width;ty=(e.clientY-r.top)/r.height;}
+hero.addEventListener("pointermove",function(e){if(e.pointerType==="touch"){lastTouch=performance.now();touched=true;}else touched=true;aim(e);});
+hero.addEventListener("pointerdown",function(e){if(e.pointerType==="touch"){lastTouch=performance.now();touched=true;aim(e);}});
+function loop(t){
+if(lastTouch&&performance.now()-lastTouch>2500){lastTouch=0;touched=false;}
+if(!touched&&!reduce){tx=0.5+0.28*Math.sin(t/2600);ty=0.55+0.2*Math.sin(t/1900);}
+cx+=(tx-cx)*0.08;cy+=(ty-cy)*0.08;
+hero.style.setProperty("--x",(cx*100)+"%");hero.style.setProperty("--y",(cy*100)+"%");
+requestAnimationFrame(loop);
+}
+if(!reduce)requestAnimationFrame(loop);
+
+function scale(){
+tick=false;
+if(reduce||grid.classList.contains("list"))return;
+var vh=window.innerHeight;
+cards.forEach(function(c){
+var r=c.getBoundingClientRect(),d=Math.abs((r.top+r.height/2)-vh/2)/(vh*0.9);
+c.style.setProperty("--s",(0.84+0.16*(1-Math.min(1,d))).toFixed(3));
+});
+}
+function onScroll(){if(!tick){tick=true;requestAnimationFrame(scale);}}
+window.addEventListener("scroll",onScroll,{passive:true});window.addEventListener("resize",onScroll);
+
+renderSocial();
+setLang(lang);
+})();
+</script>
+</body>
+</html>
